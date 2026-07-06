@@ -60,7 +60,7 @@ fraud-detection-ai/
 ## Setup
 
 ```bash
-git clone https://github.com/<your-username>/Crixsoft_Solution_Fraud_Detection_AI.git
+git clone https://<DJaggs>/Crixsoft_Solution_Fraud_Detection_AI.git
 cd Crixsoft_Solution_Fraud_Detection_AI
 python -m venv venv
 source venv/bin/activate        # Windows: venv\Scripts\activate
